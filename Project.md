@@ -37,6 +37,14 @@ Administrators can view and search registered users, review account details, dis
 
 ## Epics
 
+### Upload Profile Information - Customer
+
+Customers can provide fixed and variable information that can be used to improve personalized recommendations.
+
+- As a customer, I want to give my likes and dislikes (fixed user inputs) so that the recommendations I get are good.
+- As a customer, I want to input my mood and activity (variable user inputs) so that the recommendations I get are good.
+- As a customer, I want to integrate my Google Calendar with the platform (variable user inputs), so that I have time to attend open stores.
+
 ### Register & Manage Account — Customer
 
 Customers can register for HealthyFoodsNYC and manage their account and personal information.
