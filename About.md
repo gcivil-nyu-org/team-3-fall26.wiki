@@ -8,7 +8,8 @@ INSERT HIGH-LEVEL CONTEXT DIAGRAM HERE
 After uploading the diagram to GitHub, replace the placeholder below
 with the path or URL to the image.
 -->
-<img width="842" height="1395" alt="ContexDiagram drawio" src="https://github.com/user-attachments/assets/17b2d482-ec83-4ac4-939a-c61e3e3d495e" />
+<!-- <img width="842" height="1395" alt="ContexDiagram drawio" src="https://github.com/user-attachments/assets/17b2d482-ec83-4ac4-939a-c61e3e3d495e" /> -->
+<img width="842" height="1395" alt="ContexDiagram drawio" src="assets/ContexDiagram.drawio.png" />
 
 
 ![HealthyFoodsNYC High-Level Context Diagram](INSERT_IMAGE_URL_HERE)
