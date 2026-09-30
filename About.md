@@ -12,7 +12,7 @@ with the path or URL to the image.
 <img width="842" height="1395" alt="ContexDiagram drawio" src="assets/ContexDiagram.drawio.png" />
 
 
-![HealthyFoodsNYC High-Level Context Diagram](INSERT_IMAGE_URL_HERE)
+<!-- ![HealthyFoodsNYC High-Level Context Diagram](INSERT_IMAGE_URL_HERE) -->
 
 ## User Personas
 
