@@ -44,6 +44,7 @@ Customers can provide fixed and variable information that can be used to improve
 - As a customer, I want to give my likes and dislikes (fixed user inputs) so that the recommendations I get are good.
 - As a customer, I want to input my mood and activity (variable user inputs) so that the recommendations I get are good.
 - As a customer, I want to integrate my Google Calendar with the platform (variable user inputs), so that I have time to attend open stores.
+- As a user, I want the app to send me notifications for great deals or offers in nearby stores by accessing my location, so that I don't miss time-sensitive offers I'd only find by checking manually.
 
 ### Register & Manage Account — Customer
 
@@ -80,14 +81,7 @@ HealthyFoodsNYC provides personalized recommendations to help customers quickly 
 - As a customer, I want to be able to see what restaurants I should eat at today, so that I can meet my goals.
 - As a customer, I want to be able to scroll through a short list so I can view options quickly and easily.
 
-### Set Recommendation Preferences — Customer
 
-Customers can provide fixed and variable information that can be used to improve personalized recommendations.
-
-- As a customer, I want to give my likes and dislikes (fixed user inputs) so that the recommendations I get are good.
-- As a customer, I want to input my mood and activity (variable user inputs) so that the recommendations I get are good.
-- As a customer, I want to integrate my Google Calendar with the platform (variable user inputs), so that I have time to attend open stores.
-- As a user, I want the app to send me notifications for great deals or offers in nearby stores by accessing my location, so that I don't miss time-sensitive offers I'd only find by checking manually.
 
 ### User Management — Administrator
 
